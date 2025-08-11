@@ -1,0 +1,6 @@
+gymnasium==1.0.0a2
+pygame==2.6.1
+pre-commit==4.1.0
+numpy==2.2.4
+matplotlib==3.10.1
+seaborn==0.13.2
